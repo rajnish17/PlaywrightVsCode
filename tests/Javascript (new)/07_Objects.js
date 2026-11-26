@@ -1,3 +1,5 @@
+const Person = require('./08_Class')
+
 // Objects are collection of properties
 let person = {
 
@@ -60,3 +62,6 @@ for (let key in testConfig)
 {
     console.log(key + ":" + testConfig[key])
 }
+
+let person3 = new Person("Elon","Musk")
+person3.fullName()
