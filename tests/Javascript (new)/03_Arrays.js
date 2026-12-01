@@ -193,12 +193,12 @@ console.log(fruits1.reverse());
 
 
 // Normal way -- wont fix sorting of 005
-let scores2 = [18,98,005,32,65]
+let scores2 = [18,98,5,32,65]
 console.log(scores2.sort())
 
 
 // Right way
-let scores3 = [15,25,60,007,35]
+let scores3 = [15,25,60,7,35]
 console.log(scores3.sort((a,b) => a-b))
 
 
